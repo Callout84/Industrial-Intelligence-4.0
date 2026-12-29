@@ -8,4 +8,4 @@ O manifesto de publicação foi preparado sem identificadores privados de armaze
 
 As métricas da tabela do README foram conferidas com os resultados da calculadora semanal preservada: 27.313, 26.071 e 24.830 unidades boas por semana; resultados R$301.412,58, R$284.125,12 e R$266.851,80, respectivamente. Nenhum cenário representa resultado real ou conformidade de uma escala individual.
 
-Os testes anteriores são locais; a validação de GitHub Pages será registrada em relatório independente após o deploy. Nenhum arquivo de outro projeto foi modificado.
+Além dos testes locais, o [GitHub Pages público](https://callout84.github.io/Industrial-Intelligence-4.0/) foi testado sem login: HTTPS 200, HTML byte a byte idêntico e 18/18 verificações aprovadas. Evidência em [public_pages_qa.json](public_pages_qa.json). Nenhum arquivo de outro projeto foi modificado.

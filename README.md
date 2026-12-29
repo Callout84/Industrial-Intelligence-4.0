@@ -23,6 +23,8 @@ O **Living Factory** integra oito módulos analíticos a uma maquete industrial 
 
 ## Demonstração
 
+**[Acessar o dashboard interativo no GitHub Pages](https://callout84.github.io/Industrial-Intelligence-4.0/)** — publicado e validado sem autenticação.
+
 ![Demonstração da simulação de jornadas em 3D](assets/Living_Factory_Demo.gif)
 
 - [Arquivo do dashboard HTML](Industrial_Intelligence_Living_Factory_v2.2.html) (baixe e abra no navegador)
@@ -130,6 +132,8 @@ O [relatório de validação](docs/validation_report.md) da v2.2 registra:
 - 2.250 cenários válidos, 450 inválidos e 258.000 quadros amostrados na suíte temporal.
 - Suíte complementar: 59 combinações e 16.107 quadros amostrados (os conjuntos podem se sobrepor).
 - Testes de reprodução, seleção da planta, mudanças de escala, filtros, exportações e responsividade de 390 a 1920 px.
+
+A publicação passou também por [18/18 verificações públicas em GitHub Pages](docs/public_pages_qa.json), incluindo renderização WebGL, reprodução e pausa, mudança de jornada no mesmo sábado, filtros, exportação CSV e navegação sem login.
 
 O resultado depende das hipóteses do simulador; fluidez e renderização 3D dependem do navegador, hardware e driver. O custo acumulado é apropriação contábil ilustrativa, não fluxo de caixa. O modelo não representa um sistema SCADA, CLP, gêmeo digital conectado ou estudo de engenharia validado.
 

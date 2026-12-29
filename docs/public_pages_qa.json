@@ -1,0 +1,120 @@
+{
+  "url": "https://callout84.github.io/Industrial-Intelligence-4.0/",
+  "html_sha256": "677c34adcdfd0c84f7112ccce9be35d8e7232193966c793794301e70e63607b3",
+  "passed": 18,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Public Pages HTTPS 200, exact release SHA-256",
+      "pass": true,
+      "detail": {
+        "bytes": 5353926,
+        "sha256": "677c34adcdfd0c84f7112ccce9be35d8e7232193966c793794301e70e63607b3"
+      }
+    },
+    {
+      "name": "Public file exact: Industrial_Intelligence_Living_Factory_v2.2.html",
+      "pass": true,
+      "detail": 5353926
+    },
+    {
+      "name": "Public file exact: assets/Living_Factory_Capa.png",
+      "pass": true,
+      "detail": 390499
+    },
+    {
+      "name": "Public file exact: assets/Living_Factory_Demo.gif",
+      "pass": true,
+      "detail": 5062216
+    },
+    {
+      "name": "Public file exact: assets/Living_Factory_transition_6x1_5x2.mp4",
+      "pass": true,
+      "detail": 2232027
+    },
+    {
+      "name": "Published README author draft matches reviewed local README",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "README internal links resolve to committed files",
+      "pass": true,
+      "detail": [
+        "assets/Living_Factory_Capa.png",
+        "assets/Living_Factory_Demo.gif",
+        "Industrial_Intelligence_Living_Factory_v2.2.html",
+        "assets/Living_Factory_transition_6x1_5x2.mp4",
+        "checkpoints/v2.0/README.md",
+        "backup_v2.1.html",
+        "licenses/THIRD_PARTY_NOTICES.md",
+        "docs/publication_notes.md",
+        "docs/validation_report.md",
+        "docs/README_LIVING.md",
+        "docs/qa_living.json",
+        "docs/temporal_validation.json"
+      ]
+    },
+    {
+      "name": "New Chromium context has no authentication cookies",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Public WebGL render has 12 conceptual machines",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Public Play advances virtual clock and rendered geometry",
+      "pass": true,
+      "detail": {
+        "before": 600,
+        "after": 657.7679999999889
+      }
+    },
+    {
+      "name": "Public Pause freezes clock and scene",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Fullscreen Saturday 44h to 40h switches actual plant state",
+      "pass": true,
+      "detail": {
+        "44h": 12,
+        "40h": 0
+      }
+    },
+    {
+      "name": "Fullscreen speed synchronized",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Sector camera and context work",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2D fallback has twelve selectable assets",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Public historical filter returns exact twelve matching month×machine rows",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Public CSV exports three selected records",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "All eight analytical views navigated with zero JS page errors",
+      "pass": true,
+      "detail": []
+    }
+  ]
+}
