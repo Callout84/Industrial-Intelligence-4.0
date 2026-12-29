@@ -1,0 +1,251 @@
+{
+  "purpose": "Supplemental hypothetical operational research; not source of factory telemetry or interactive scenario KPIs.",
+  "scenarios": [
+    {
+      "weekly_hours": 44,
+      "aggregate_good": 27313,
+      "aggregate_gross": 27819,
+      "allocation_cpsat": {
+        "eligible": true,
+        "status": "OPTIMAL",
+        "total_assigned": 60,
+        "total_required": 60,
+        "vacancies": 0,
+        "assignments": [
+          {
+            "role": "production",
+            "shift": 1,
+            "assigned": 24,
+            "required": 24,
+            "vacancies": 0
+          },
+          {
+            "role": "production",
+            "shift": 2,
+            "assigned": 24,
+            "required": 24,
+            "vacancies": 0
+          },
+          {
+            "role": "maintenance",
+            "shift": 1,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "maintenance",
+            "shift": 2,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "quality",
+            "shift": 1,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "quality",
+            "shift": 2,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "logistics",
+            "shift": 1,
+            "assigned": 0,
+            "required": 0,
+            "vacancies": 0
+          },
+          {
+            "role": "logistics",
+            "shift": 2,
+            "assigned": 0,
+            "required": 0,
+            "vacancies": 0
+          }
+        ],
+        "limitation": "Headcount allocation by fixed role/shift before absence; no individual roster or legal compliance certification."
+      },
+      "queue_simpy": {
+        "eligible": true,
+        "units_requested": 34850,
+        "completed": 27816,
+        "good_units": 27310,
+        "uncompleted": 7034,
+        "mean_completion_virtual_hours": 39.55385874658045,
+        "effective_hours_per_cell": 79.08219710665263,
+        "cells": 12,
+        "limitation": "One FIFO, identical effective rate, all jobs released at start; no physical dispatch, shifts or random failure events. Difference from aggregate reflects whole-unit rounding per cell."
+      }
+    },
+    {
+      "weekly_hours": 42,
+      "aggregate_good": 26071,
+      "aggregate_gross": 26554,
+      "allocation_cpsat": {
+        "eligible": true,
+        "status": "OPTIMAL",
+        "total_assigned": 60,
+        "total_required": 60,
+        "vacancies": 0,
+        "assignments": [
+          {
+            "role": "production",
+            "shift": 1,
+            "assigned": 24,
+            "required": 24,
+            "vacancies": 0
+          },
+          {
+            "role": "production",
+            "shift": 2,
+            "assigned": 24,
+            "required": 24,
+            "vacancies": 0
+          },
+          {
+            "role": "maintenance",
+            "shift": 1,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "maintenance",
+            "shift": 2,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "quality",
+            "shift": 1,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "quality",
+            "shift": 2,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "logistics",
+            "shift": 1,
+            "assigned": 0,
+            "required": 0,
+            "vacancies": 0
+          },
+          {
+            "role": "logistics",
+            "shift": 2,
+            "assigned": 0,
+            "required": 0,
+            "vacancies": 0
+          }
+        ],
+        "limitation": "Headcount allocation by fixed role/shift before absence; no individual roster or legal compliance certification."
+      },
+      "queue_simpy": {
+        "eligible": true,
+        "units_requested": 34850,
+        "completed": 26544,
+        "good_units": 26062,
+        "uncompleted": 8306,
+        "mean_completion_virtual_hours": 37.74587727735333,
+        "effective_hours_per_cell": 75.48755178362298,
+        "cells": 12,
+        "limitation": "One FIFO, identical effective rate, all jobs released at start; no physical dispatch, shifts or random failure events. Difference from aggregate reflects whole-unit rounding per cell."
+      }
+    },
+    {
+      "weekly_hours": 40,
+      "aggregate_good": 24830,
+      "aggregate_gross": 25290,
+      "allocation_cpsat": {
+        "eligible": true,
+        "status": "OPTIMAL",
+        "total_assigned": 60,
+        "total_required": 60,
+        "vacancies": 0,
+        "assignments": [
+          {
+            "role": "production",
+            "shift": 1,
+            "assigned": 24,
+            "required": 24,
+            "vacancies": 0
+          },
+          {
+            "role": "production",
+            "shift": 2,
+            "assigned": 24,
+            "required": 24,
+            "vacancies": 0
+          },
+          {
+            "role": "maintenance",
+            "shift": 1,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "maintenance",
+            "shift": 2,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "quality",
+            "shift": 1,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "quality",
+            "shift": 2,
+            "assigned": 3,
+            "required": 3,
+            "vacancies": 0
+          },
+          {
+            "role": "logistics",
+            "shift": 1,
+            "assigned": 0,
+            "required": 0,
+            "vacancies": 0
+          },
+          {
+            "role": "logistics",
+            "shift": 2,
+            "assigned": 0,
+            "required": 0,
+            "vacancies": 0
+          }
+        ],
+        "limitation": "Headcount allocation by fixed role/shift before absence; no individual roster or legal compliance certification."
+      },
+      "queue_simpy": {
+        "eligible": true,
+        "units_requested": 34850,
+        "completed": 25284,
+        "good_units": 24824,
+        "uncompleted": 9566,
+        "mean_completion_virtual_hours": 35.954952237081194,
+        "effective_hours_per_cell": 71.89290646059331,
+        "cells": 12,
+        "limitation": "One FIFO, identical effective rate, all jobs released at start; no physical dispatch, shifts or random failure events. Difference from aggregate reflects whole-unit rounding per cell."
+      }
+    }
+  ]
+}

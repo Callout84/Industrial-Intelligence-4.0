@@ -1,0 +1,19 @@
+{
+  "html_sha256": "952f9c888c16a13979611bae7a42754eb54237d00a441c392d9cd59f09799df3",
+  "checks": [
+    {
+      "name": "mouse real trace tooltip",
+      "pass": true,
+      "tooltip": "Apr 1, 2026Produção: 122,204.00 un.",
+      "errors": []
+    },
+    {
+      "name": "touch real trace tooltip",
+      "pass": true,
+      "tooltip": "Apr 1, 2026Produção: 122,204.00 un.",
+      "errors": []
+    }
+  ],
+  "passed": 2,
+  "failed": 0
+}

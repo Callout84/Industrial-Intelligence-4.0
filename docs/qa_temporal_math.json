@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "cases": 59,
+  "valid": 41,
+  "invalid": 18,
+  "sampledFrames": 16107,
+  "seed": 42,
+  "checks": "All sampled frames check monotonic/bounded aggregates, exact machine sums, active worker slots, deterministic start, stop states; valid week ends reconcile seven values to unmodified model."
+}

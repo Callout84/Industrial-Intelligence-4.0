@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Industrial Intelligence 4.0 — estudo educacional de produção, manutenção, capacidade e jornadas em uma indústria fictícia">
+<title>Industrial Intelligence 4.0 | Titanium Industrial</title>
+<style>/*__STYLES__*/</style>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<div class="app-shell">
+<aside id="sidebar" class="sidebar">
+  <div class="brand"><div class="brand-emblem" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M5 11 L21 3 37 11V31 L21 39 5 31Z M14 16 L21 12 28 16V26L21 30 14 26Z M21 3V12 M37 31L28 26 M5 31L14 26" fill="none" stroke="currentColor" stroke-width="2"/></svg></div><div class="brand-copy"><strong>INDUSTRIAL<span>INTELLIGENCE 4.0</span></strong><small>FUTURE INTELLIGENCE · V2.0</small></div></div>
+  <button class="collapse" id="sidebar-toggle" type="button" aria-label="Recolher menu" aria-expanded="true" title="Recolher menu">☰ <span>Recolher menu</span></button>
+  <div class="sidebar-label">CENTRAL DE COMANDO</div>
+  <nav aria-label="Módulos analíticos" id="navigation">
+    <button type="button" data-view="executive" aria-current="page"><span class="nav-icon">▦</span><span>Visão executiva</span><small>01</small></button>
+    <button type="button" data-view="workforce"><span class="nav-icon">♙</span><span>Equipes e jornadas</span><small>02</small></button>
+    <button type="button" data-view="production"><span class="nav-icon">⊞</span><span>Produção e gargalos</span><small>03</small></button>
+    <button type="button" data-view="sensors"><span class="nav-icon">∿</span><span>Sensores e ativos</span><small>04</small></button>
+    <button type="button" data-view="maintenance"><span class="nav-icon">⊕</span><span>Manutenção preditiva</span><small>05</small></button>
+    <button type="button" data-view="quality"><span class="nav-icon">◎</span><span>Qualidade e OEE</span><small>06</small></button>
+    <button type="button" data-view="economics"><span class="nav-icon">⟐</span><span>Simulador econômico</span><small>07</small></button>
+    <button type="button" data-view="governance"><span class="nav-icon">≡</span><span>Governança</span><small>08</small></button>
+  </nav>
+  <div class="sidebar-footer"><i class="status-dot"></i><div><strong>Ambiente educacional</strong><small>Histórico sintético · offline</small></div></div>
+  <div class="sidebar-author">Hewerson Francelino<br>Data Science · Alura<br><span>Desenvolvimento assistido por IA</span></div>
+</aside>
+<main id="main" class="main">
+<header class="topbar"><div><p class="eyebrow">TI / DIGITAL TWIN & WORKFORCE</p><h1 id="page-title">Central de operações</h1><p id="page-subtitle">Asterion Componentes Industriais · Fábrica conceitual</p></div><div class="header-meta"><span class="badge">TITANIUM INDUSTRIAL</span><div class="header-status"><i class="status-dot"></i> CENÁRIO EDUCACIONAL <small>Sem telemetria ao vivo</small></div></div></header>
+<section class="filters" aria-label="Filtros sincronizados de histórico">
+  <label>DE <select id="start-month" aria-label="Mês inicial"></select></label><label>ATÉ <select id="end-month" aria-label="Mês final"></select></label>
+  <label>LINHA <select id="line-filter" aria-label="Linha de produção"></select></label><label>ATIVO <select id="asset-filter" aria-label="Equipamento"></select></label>
+  <button id="reset-filter" class="secondary" type="button">Restaurar</button><button id="export-csv" class="primary" type="button">↓ CSV do recorte</button>
+  <span class="filter-scope" id="scope-info" aria-live="polite"></span>
+</section>
+<div id="banner" class="banner" role="note"><span><b>MODELO EDUCACIONAL</b> · Indústria fictícia, dados industriais reproduzíveis.</span><span>Benchmarks externos e cenários hipotéticos separados. Sem dados reais de empregados ou máquinas.</span></div>
+<div id="live-message" class="sr-only" aria-live="polite"></div>
+<div id="views">
+<section class="view" data-panel="executive" id="view-executive">
+<div class="operation-strip" id="operation-strip"></div>
+<div class="executive-grid">
+  <div class="kpi-stack" id="kpis-executive"></div>
+  <article class="panel factory-panel">
+  <div class="panel-heading"><div><span class="eyebrow">01 / GÊMEO DIGITAL CONCEITUAL</span><h2>Planta industrial</h2></div><div class="segmented" aria-label="Modo do modelo"><button id="mode-history" class="active" type="button">Histórico</button><button id="mode-scenario" type="button">Cenário</button></div></div>
+  <div class="factory-stage" id="factory-stage">
+    <div id="factory3d" role="img" aria-label="Maquete conceitual interativa de fábrica, selecione máquinas em 3D"></div>
+    <div id="factory2d" hidden aria-label="Visualização alternativa 2D da fábrica"></div>
+    <div class="stage-tools">
+      <button id="cam-orbit" type="button" title="Perspectiva isométrica">◈ Iso</button>
+      <button id="cam-top" type="button" title="Visão aérea">▣ Topo</button>
+      <button id="cam-detail" type="button" title="Aproximar equipamento">⊕ Detalhe</button>
+      <button id="toggle-2d" type="button" aria-pressed="false">Alternar 2D</button>
+    </div>
+    <div class="stage-scale" id="stage-info">Arraste para girar · Roda/pinça para zoom · Toque/clique para selecionar</div>
+  </div>
+  <div class="factory-legend" aria-label="Legenda da maquete"><span><i style="--c:var(--normal)"></i>Normal</span><span><i style="--c:var(--attention)"></i>Atenção</span><span><i style="--c:var(--risk)"></i>Crítico</span><span><i style="--c:var(--production)"></i>Selecionado</span><span><i style="--c:var(--muted)"></i>Sem recorte</span></div>
+  <div class="factory-caption">Modelo conceitual, sem escala de engenharia. Estações paralelas; esteiras e áreas de apoio ilustrativas. Estados históricos refletem o último mês do recorte; no cenário, representam apenas a condição agregada hipotética.</div>
+  </article>
+  <aside class="panel machine-inspector"><div class="panel-heading"><div><span class="eyebrow">ATIVO SELECIONADO</span><h2 id="asset-title">Selecionar equipamento</h2></div></div><div id="asset-details"></div><div class="inspector-actions"><button id="open-sensors" class="secondary" type="button">Ver análise de sensores →</button></div></aside>
+</div>
+<div class="section-header"><h2>Desempenho histórico</h2><span>Indicadores calculados no recorte ativo</span></div>
+<div class="chart-grid"><article class="panel chart-panel"><h3>Demanda, produção e unidades boas</h3><div class="plot" id="exec-trend" role="img" aria-label="Série histórica de produção"></div></article><article class="panel chart-panel"><h3>Eficiência por linha</h3><div class="plot" id="exec-oee" role="img" aria-label="OEE por linha"></div></article></div>
+</section>
+<section class="view" data-panel="workforce" id="view-workforce" hidden>
+<div class="legal-strip"><div><strong>Referências de jornada no modelo</strong><p>44h: referência histórica 6×1, não vigente para o regime geral após 16/12/2026. 42h: transição desde 16/12/2026; 40h: referência a partir de 16/12/2027. A remuneração mensal é preservada.</p></div><a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm" target="_blank" rel="noopener noreferrer">EC 141/2026 ↗</a></div>
+<div class="scenario-grid"><article class="panel controls-panel"><div class="panel-heading"><h2>Parâmetros da equipe</h2><span class="badge violet">HIPÓTESE</span></div><div id="workforce-controls" class="scenario-controls"></div><button class="secondary" id="reset-scenario">Restaurar premissas</button></article><article class="panel"><div class="panel-heading"><h2>Impacto na operação</h2></div><div id="workforce-summary" class="result-grid"></div><p class="note" id="scenario-validity" aria-live="polite"></p><div class="plot" id="workforce-coverage"></div></article></div>
+<div class="section-header"><h2>Comparação de estratégias</h2><span>Simulação semanal, sem recomendação legal/operacional</span></div>
+<div class="chart-grid"><article class="panel chart-panel wide"><h3>Jornadas 44h / 42h / 40h · mesmas premissas e remuneração</h3><div class="plot" id="workforce-regimes"></div></article><article class="panel chart-panel"><h3>Produção boa × demanda</h3><div class="plot" id="workforce-compare"></div></article><article class="panel chart-panel"><h3>Horas e quadro de referência</h3><div id="workforce-roles"></div></article></div>
+</section>
+<section class="view" data-panel="production" id="view-production" hidden>
+<div class="kpi-grid" id="kpis-production"></div>
+<div class="chart-grid"><article class="panel chart-panel wide"><h3>Plano, demanda e produção realizada</h3><div class="plot tall" id="production-trend"></div></article><article class="panel chart-panel"><h3>Cobertura de demanda por ativo</h3><div class="plot tall" id="production-ranking"></div></article><article class="panel chart-panel"><h3>Capacidade ociosa e tempos de parada</h3><div class="plot tall" id="production-hours"></div></article></div>
+<article class="panel"><h3>Ranking de ativos · atenção por capacidade</h3><div class="table-wrap" id="production-table"></div></article>
+</section>
+<section class="view" data-panel="sensors" id="view-sensors" hidden>
+<div class="notice"><b>Janela de sensores:</b> últimos 90 dias disponíveis do dataset; respeita os filtros de mês e ativo. Sensores simulados não constituem telemetria. Nenhum limite técnico de segurança real.</div>
+<div class="kpi-grid" id="kpis-sensors"></div>
+<div class="chart-grid"><article class="panel chart-panel"><h3>Temperatura média diária (°C)</h3><div class="plot tall" id="sensor-temperature"></div></article><article class="panel chart-panel"><h3>Vibração média diária (mm/s)</h3><div class="plot tall" id="sensor-vibration"></div></article><article class="panel chart-panel"><h3>Potência média diária (kW)</h3><div class="plot tall" id="sensor-power"></div></article><article class="panel chart-panel"><h3>Vibração × temperatura</h3><div class="plot tall" id="sensor-scatter"></div></article></div>
+</section>
+<section class="view" data-panel="maintenance" id="view-maintenance" hidden>
+<div class="kpi-grid" id="kpis-maintenance"></div>
+<div class="chart-grid"><article class="panel chart-panel"><h3>Falhas e duração de reparo</h3><div class="plot tall" id="maintenance-failures"></div></article><article class="panel chart-panel"><h3>MTBF e MTTR por equipamento</h3><div class="plot tall" id="maintenance-times"></div></article></div>
+<div class="section-header"><h2>Laboratório preditivo</h2><span>Benchmark externo independente · não mede Asterion</span></div>
+<article class="panel"><div id="benchmark-info"></div><div class="chart-grid"><div class="plot tall" id="benchmark-metrics"></div><div class="plot tall" id="benchmark-rul"></div></div><div class="table-wrap" id="benchmark-table"></div></article>
+</section>
+<section class="view" data-panel="quality" id="view-quality" hidden>
+<div class="kpi-grid" id="kpis-quality"></div>
+<div class="chart-grid"><article class="panel chart-panel"><h3>Disponibilidade, desempenho e qualidade</h3><div class="plot tall" id="quality-oee"></div></article><article class="panel chart-panel"><h3>Perdas de qualidade por equipamento</h3><div class="plot tall" id="quality-reject"></div></article><article class="panel chart-panel wide"><h3>Sazonalidade · taxa de rejeição</h3><div class="plot tall" id="quality-heat"></div></article></div>
+</section>
+<section class="view" data-panel="economics" id="view-economics" hidden>
+<div class="scenario-grid"><article class="panel controls-panel"><div class="panel-heading"><h2>Simulador econômico</h2><span class="badge violet">HIPOTÉTICO</span></div><div class="notice">Os parâmetros de equipe são compartilhados com Equipes e jornadas. O salário mensal é mantido em todas as comparações.</div><div id="economics-controls" class="scenario-controls"></div><button id="optimize-btn" class="primary">Buscar cenário de menor custo viável</button><p class="note" id="optimize-result" aria-live="polite"></p><button id="export-scenario" class="secondary">↓ Exportar cenário JSON</button></article><article class="panel"><h2>Resultado semanal</h2><div id="economics-summary" class="result-grid"></div><div class="plot tall" id="econ-sensitivity"></div></article></div>
+<div class="chart-grid"><article class="panel chart-panel"><h3>Custo por estratégia</h3><div class="plot tall" id="econ-comparison"></div></article><article class="panel chart-panel"><h3>Custos históricos · recorte</h3><div class="plot tall" id="econ-costs"></div></article></div>
+</section>
+<section class="view" data-panel="governance" id="view-governance" hidden>
+<div class="kpi-grid" id="kpis-governance"></div>
+<div class="chart-grid"><article class="panel"><h3>Proveniência e limites</h3><div id="governance-meta"></div></article><article class="panel"><h3>Definições e fórmulas</h3><dl class="definition-list"><dt>Disponibilidade</dt><dd>Horas em operação ÷ horas planejadas.</dd><dt>Desempenho</dt><dd>Horas ideais para a produção realizada ÷ horas em operação.</dd><dt>Qualidade</dt><dd>Unidades boas ÷ unidades produzidas.</dd><dt>OEE</dt><dd>Disponibilidade × desempenho × qualidade. Razões calculadas após somar numeradores e denominadores.</dd><dt>MTBF / MTTR</dt><dd>Horas de operação ÷ falhas; e horas de reparo ÷ falhas. Indisponível se não houver falha no recorte.</dd><dt>Margem</dt><dd>(Receita − custo) ÷ receita, sem inferir fluxo de caixa.</dd><dt>Ruptura de produção</dt><dd>Déficit (quando positivo) entre demanda e produção boa; não é um indicador de estoque real.</dd></dl></article></div>
+<article class="panel"><h3>Referências, transparência e restrições</h3><p>Este projeto não representa empresa, trabalhadores ou equipamentos reais. Benchmarks AI4I (UCI) e C-MAPSS (NASA) são estudos distintos; nenhum registro é atribuído à fábrica fictícia. A EC 141/2026 é referência de cenários, não parecer jurídico. Regimes especiais, turnos de revezamento, descanso, convenção coletiva e regras de cada atividade requerem análise específica.</p><p>Hewerson Francelino, estudante iniciante de Data Science na Alura, em transição de carreira e buscando a primeira oportunidade na área. Ainda sem ensino superior, com intenção de ingressar futuramente na faculdade. Concebeu, definiu objetivos e acompanhou o projeto; a implementação, análises, testes e automação tiveram apoio de inteligência artificial.</p><p><a href="https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset" target="_blank" rel="noopener noreferrer">UCI AI4I 2020</a> · <a href="https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data" target="_blank" rel="noopener noreferrer">NASA C-MAPSS</a> · <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm" target="_blank" rel="noopener noreferrer">Planalto – EC 141/2026</a></p></article>
+</section>
+</div>
+<footer>INDUSTRIAL INTELLIGENCE 4.0 • TITANIUM INDUSTRIAL • Dados sintéticos e cenários educacionais • Sem vínculo institucional</footer>
+</main>
+</div>
+<script>/*__PLOTLY__*/</script>
+<script>/*__THREE__*/</script>
+<script>const INDUSTRIAL_DATA = /*__DATA__*/; const INDUSTRIAL_BENCHMARK = /*__BENCHMARK__*/;</script>
+<script>/*__SCENARIO__*/</script>
+<script>/*__FACTORY__*/</script>
+<script>/*__APP__*/</script>
+</body>
+</html>

@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-29T11:37:06.125612+00:00",
+  "html_sha256": "677c34adcdfd0c84f7112ccce9be35d8e7232193966c793794301e70e63607b3",
+  "passed": 97,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Exact v2.1 backup retained",
+      "pass": true,
+      "detail": "309d1c4f38d5a49e2c5ba6eb22381853187848e3cea459219993c212ad22de4e"
+    },
+    {
+      "name": "Preserved original Plotly byte-for-byte",
+      "pass": true,
+      "detail": "3baddf12a4f47ac22f006078f95c38b21abd53d1511b80e600a60cf0c52bab6e"
+    },
+    {
+      "name": "Preserved original Three.js byte-for-byte",
+      "pass": true,
+      "detail": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+    },
+    {
+      "name": "Preserved original embedded data + benchmarks byte-for-byte",
+      "pass": true,
+      "detail": "866aa5baeda02ab67c8e3cda6b7f165859c55337bc462f01f690142d59c15cb6"
+    },
+    {
+      "name": "Preserved original weekly calculator byte-for-byte",
+      "pass": true,
+      "detail": "8bccaa700b20b4e8feb595002cd0876fe12460983248215834470fad3ff8fe85"
+    },
+    {
+      "name": "Original 564 month×machine rows and 12 machine IDs retained",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Original two independent benchmarks retained",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "All eight analytics modules retained with unique DOM ids",
+      "pass": true,
+      "detail": {
+        "views": [
+          "executive",
+          "workforce",
+          "production",
+          "sensors",
+          "maintenance",
+          "quality",
+          "economics",
+          "governance"
+        ],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "name": "No remote embedded assets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Offline initial executive panel ready and educational banner visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Titanium palette preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Default historical filter exact original records",
+      "pass": true,
+      "detail": 132
+    },
+    {
+      "name": "Historical executive aggregates reconcile independently",
+      "pass": true,
+      "detail": {
+        "rows": 132,
+        "good_units": 1317077,
+        "OEE": 77.82243211372955
+      }
+    },
+    {
+      "name": "Actual 3D states remain equal to historical monthly status",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Historical view remains completely static",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Date + line filters exact original 12 records",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "name": "Asset filter exact three months",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Real CSV export exact selected rows",
+      "pass": true,
+      "detail": {
+        "rows": 3,
+        "cols": 27
+      }
+    },
+    {
+      "name": "Navigation and charts: executive",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "Navigation and charts: workforce",
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "name": "Navigation and charts: production",
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "name": "Navigation and charts: sensors",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "Navigation and charts: maintenance",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "Navigation and charts: quality",
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "name": "Navigation and charts: economics",
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "name": "Navigation and charts: governance",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "Existing workforce controls recalculate original model",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Existing optimization continues to return results",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Existing scenario JSON export works",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Chart legend hides and restores actual trace",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Actual Plotly PNG export decodes",
+      "pass": true,
+      "detail": [
+        1280,
+        720
+      ]
+    },
+    {
+      "name": "Actual WebGL canvas available offline",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Top, detail and iso camera controls",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Actual pointer drag rotates camera",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Actual wheel zoom changes camera",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2D fallback presents all 12 tiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2D actual pointer selects machine context",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Actual WebGL pick updates contextual machine",
+      "pass": true,
+      "detail": "M09"
+    },
+    {
+      "name": "44h scenario is valid and projected totals equal original model",
+      "pass": true,
+      "detail": {
+        "good": 27313,
+        "cost": 394443.0603080786
+      }
+    },
+    {
+      "name": "44h calendar hours and rest days match weekly assumptions",
+      "pass": true,
+      "detail": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "44h initial production accumulator is zero",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "44h accumulated quantities monotonic and physically bounded",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "44h nonworking periods have zero operating equipment and presence",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "44h end-of-week exact reconciliation for six measures",
+      "pass": true,
+      "detail": {
+        "actual": {
+          "production": 27819,
+          "good": 27313,
+          "cost": 394443.0603080786,
+          "revenue": 695855.637965132,
+          "productive_hours": 948.9855941967246,
+          "capacity": 27819,
+          "profit": 301412.5776570534
+        },
+        "weekly_good": 27313
+      }
+    },
+    {
+      "name": "44h end-of-week plant stopped",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "42h scenario is valid and projected totals equal original model",
+      "pass": true,
+      "detail": {
+        "good": 26071,
+        "cost": 380087.9746425334
+      }
+    },
+    {
+      "name": "42h calendar hours and rest days match weekly assumptions",
+      "pass": true,
+      "detail": [
+        8.4,
+        8.4,
+        8.4,
+        8.4,
+        8.4,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "42h initial production accumulator is zero",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "42h accumulated quantities monotonic and physically bounded",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "42h nonworking periods have zero operating equipment and presence",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "42h end-of-week exact reconciliation for six measures",
+      "pass": true,
+      "detail": {
+        "actual": {
+          "production": 26554,
+          "good": 26071,
+          "cost": 380087.9746425334,
+          "revenue": 664213.097696663,
+          "productive_hours": 905.8328289406459,
+          "capacity": 26554,
+          "profit": 284125.1230541296
+        },
+        "weekly_good": 26071
+      }
+    },
+    {
+      "name": "42h end-of-week plant stopped",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "40h scenario is valid and projected totals equal original model",
+      "pass": true,
+      "detail": {
+        "good": 24830,
+        "cost": 365744.236870795
+      }
+    },
+    {
+      "name": "40h calendar hours and rest days match weekly assumptions",
+      "pass": true,
+      "detail": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "40h initial production accumulator is zero",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "40h accumulated quantities monotonic and physically bounded",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "40h nonworking periods have zero operating equipment and presence",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "40h end-of-week exact reconciliation for six measures",
+      "pass": true,
+      "detail": {
+        "actual": {
+          "production": 25290,
+          "good": 24830,
+          "cost": 365744.236870795,
+          "revenue": 632596.0345137564,
+          "productive_hours": 862.7141765424769,
+          "capacity": 25290,
+          "profit": 266851.7976429614
+        },
+        "weekly_good": 24830
+      }
+    },
+    {
+      "name": "40h end-of-week plant stopped",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Saturday operates in historical 6×1 and rests in 5×2 at same day",
+      "pass": true,
+      "detail": {
+        "6x1": 12,
+        "5x2": 0
+      }
+    },
+    {
+      "name": "Weekly comparison changes projected production but not salary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Day and shift manual selection moves clock to second shift Tuesday",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Manual keyboard End reaches exact week completion",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Restart resets clock and accumulator",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Separate projected/accumulated UI labels",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Before playback both virtual clock and rendered mechanisms are frozen",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Play advances actual virtual clock and canvas geometry",
+      "pass": true,
+      "detail": {
+        "first": 600,
+        "after": 700.8240000000225
+      }
+    },
+    {
+      "name": "Pause freezes clock and every rendered actor",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Stage play control starts same timer",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Week pause stops stage animation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Playback speed 1x advances with recorded factor",
+      "pass": true,
+      "detail": {
+        "minutes": 57.63600000000565
+      }
+    },
+    {
+      "name": "Playback speed 2x advances with recorded factor",
+      "pass": true,
+      "detail": {
+        "minutes": 115.34400000002245
+      }
+    },
+    {
+      "name": "Playback speed 5x advances with recorded factor",
+      "pass": true,
+      "detail": {
+        "minutes": 288.2399999999441
+      }
+    },
+    {
+      "name": "Playback speed 10x advances with recorded factor",
+      "pass": true,
+      "detail": {
+        "minutes": 576.1199999998321
+      }
+    },
+    {
+      "name": "10x advances materially faster than 1x",
+      "pass": true,
+      "detail": {
+        "1": 57.63600000000565,
+        "2": 115.34400000002245,
+        "5": 288.2399999999441,
+        "10": 576.1199999998321
+      }
+    },
+    {
+      "name": "Rest playback advances clock while production and meshes stay idle",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Selecting historical view stops shared timer",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Invalid 42h without agreement cannot play or operate machines",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Impossible 42h × 3 shifts blocked",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Factory and simulation expose same 12 cells and calculated state mapping",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Rendered scene includes visible actors and goods during work",
+      "pass": true,
+      "detail": {
+        "visible": 29,
+        "rendered": 36,
+        "forklift": true,
+        "belts": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "name": "Sector focus changes camera and contextual metrics",
+      "pass": true,
+      "detail": "Montagem"
+    },
+    {
+      "name": "Fullscreen button actually expands the factory panel",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Fullscreen regime/day controls synchronize same Saturday 6x1→5x2",
+      "pass": true,
+      "detail": {
+        "44": 12,
+        "40": 0
+      }
+    },
+    {
+      "name": "Fullscreen speed selector synchronizes main player",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Fullscreen restore retains the factory and all controls",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Rest status removes workers, moving goods and operating forklifts",
+      "pass": true,
+      "detail": {
+        "6x1": {
+          "visible": 29,
+          "rendered": 36,
+          "forklift": true,
+          "belts": [
+            10,
+            10
+          ]
+        },
+        "5x2": {
+          "visible": 0,
+          "rendered": 36,
+          "forklift": false,
+          "belts": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "name": "Desktop zero page errors, console errors and external HTTP requests",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "console": [],
+        "external": []
+      }
+    },
+    {
+      "name": "Responsive viewport 1280 no body overflow",
+      "pass": true,
+      "detail": {
+        "scroll": 1280,
+        "width": 1280
+      }
+    },
+    {
+      "name": "Responsive viewport 768 no body overflow",
+      "pass": true,
+      "detail": {
+        "scroll": 768,
+        "width": 768
+      }
+    },
+    {
+      "name": "Responsive viewport 390 no body overflow",
+      "pass": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "name": "Automatic WebGL-less 2D fallback on mobile",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Physical touchscreen selects actual 2D machine",
+      "pass": true,
+      "detail": "Célula de união 08"
+    },
+    {
+      "name": "Physical touchscreen switches regime and week model",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Sensor module charts still render without WebGL",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Mobile zero unhandled JavaScript exceptions and remote requests",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "external": [],
+        "console": [
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Failed to create a WebGL2 context.",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Failed to create a WebGL2 context.",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+          "THREE.WebGLRenderer: Error creating WebGL context."
+        ]
+      }
+    },
+    {
+      "name": "Exact final HTML hash unchanged during QA",
+      "pass": true,
+      "detail": "677c34adcdfd0c84f7112ccce9be35d8e7232193966c793794301e70e63607b3"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "backup_sha256": "309d1c4f38d5a49e2c5ba6eb22381853187848e3cea459219993c212ad22de4e",
+  "html_sha256": "677c34adcdfd0c84f7112ccce9be35d8e7232193966c793794301e70e63607b3",
+  "html_bytes": 5353926,
+  "protected_scripts": [
+    {
+      "index": 0,
+      "sha256": "3baddf12a4f47ac22f006078f95c38b21abd53d1511b80e600a60cf0c52bab6e"
+    },
+    {
+      "index": 1,
+      "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+    },
+    {
+      "index": 2,
+      "sha256": "866aa5baeda02ab67c8e3cda6b7f165859c55337bc462f01f690142d59c15cb6"
+    },
+    {
+      "index": 3,
+      "sha256": "8bccaa700b20b4e8feb595002cd0876fe12460983248215834470fad3ff8fe85"
+    }
+  ],
+  "protected_original": "Plotly, Three.js, embedded analytical data+benchmark, scenario model unchanged byte-for-byte"
+}

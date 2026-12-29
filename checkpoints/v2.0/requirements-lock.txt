@@ -1,0 +1,11 @@
+# Versions used for local validation (Python 3.12)
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+openpyxl==3.1.5
+plotly==6.9.0
+pytest==9.2.0
+Pillow==13.0.0
+playwright==1.62.0
+simpy==4.1.2
+ortools==9.15.6755

@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "reproducibility": "CSV, JSON and SQLite logical data repeat with the fixed seed; XLSX container metadata timestamps may vary.",
+  "hashes": {
+    "data/industrial.sqlite": "e0e1ca694f8eba6b63842c2946b10de1e7bafb28f20ba06b62ee8472716badfe",
+    "data/Industrial_Intelligence.xlsx": "50b68aaa1c78daab7b6aae376c9956ac99e42c80ac6c67b206cb2ee320e62e1d",
+    "data/dashboard_data.json": "06ed5e234908a9187c69814c4801aad58a3d8afd30c7780076fae23691c2015a",
+    "data/quality_audit.json": "bf808fb1f8efd1b5cb4de8277ec9728fc4dd1ea912b714e3968f0680bfa8fd5e",
+    "data/bronze/dim_calendar.csv": "aa1c142a620fdeb91e2a5614660d57705d86f3279e84746f882f602ed21fbf41",
+    "data/bronze/dim_employee.csv": "e5da9df87dd6ae48ed932860cfae18a3cb2398a0d0e08952ee48cce4c3d2e4a6",
+    "data/bronze/dim_machine.csv": "fca316b5af7b6003e82ff5e2e9b02be60d44298384138c74d773ba759b325033",
+    "data/bronze/dim_shift.csv": "e7fac1bb1f229b091e9c1fb1ffa505788eadff6c959ff5c0e6346f334ef490ad",
+    "data/bronze/machine_day.csv": "62cda3625f7a2b61a5e82cc312556f958e8ec7a9b9d4caf04fc33fd08d9975ab",
+    "data/bronze/workforce_day.csv": "5a707b85ec275f368539fc60f828a7063bf69a2da13c4309d1927dfe274ba060",
+    "data/silver/machine_day.csv": "755f2a233bc381f3a68bde5a5707d42d3daa35be0b7054beced2947448d0c9f1",
+    "data/silver/rejected_machine_day.csv": "f9c19fcf9caa6e1a6e1ab24b66760593f60bd314cd99c8faf7e551ef4300a906",
+    "data/silver/workforce_day.csv": "5a707b85ec275f368539fc60f828a7063bf69a2da13c4309d1927dfe274ba060",
+    "data/gold/executive_monthly.csv": "853042dc8d8a587b917280b296b6e0ed85ffa2dbec3ec133364cd5e86b21fa6c",
+    "data/gold/machine_kpis.csv": "9e41024b79d3537bf09cfcf391c4fcd354f01fa40c0a724f51445dc67f2d1dc8",
+    "data/gold/machine_latest.csv": "9f4a7f79450fdc59e265b148bc9599e7dabe4f6c5949e145f931e7d5ed9e12e1",
+    "data/gold/machine_monthly.csv": "5662125e06f6ec4528f214372cf9e8de4d5fc9af77552c6897ce5c64b6734a4d",
+    "data/gold/sensors_recent_90_days.csv": "609ca4dafda024ddf7665ed745c45021a0c9474ccea4ca049d7b66fad6a6e1e9",
+    "data/gold/workforce_monthly.csv": "934d3aebdd6630fdf9202542c06b2cda65d55f4ae7229829c7fb6cc0b565eed0"
+  }
+}

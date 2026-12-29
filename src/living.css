@@ -1,0 +1,64 @@
+/* Living Factory v2.2: focused overrides, original Titanium palette retained. */
+.living-clock-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0 4px;padding:10px;background:#0a1623;border:1px solid #34465c;border-radius:5px}
+.living-clock-row .clock-readout{min-width:165px;border-left:3px solid var(--production);padding:2px 10px}
+.clock-readout strong{display:block;font-size:18px;line-height:1.25;color:var(--production);font-variant-numeric:tabular-nums}
+.clock-readout small{display:block;color:var(--muted);font-size:10px;max-width:240px}
+.living-time-range{flex:1 1 280px;min-width:0}.living-time-range label{display:block;color:var(--muted);font-size:10px}
+#twin-time{width:100%;accent-color:var(--production);cursor:pointer;margin:7px 0 1px}
+.living-time-ticks{display:flex;justify-content:space-between;color:#94aac2;font-size:9px}
+.living-results-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;color:#bfcfe0;font-size:10px;font-weight:700;letter-spacing:.04em}
+.living-accumulated,.twin-comparison{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:6px 0 4px}
+.living-accumulated>div{background:#0b1927;border:1px solid #33506b;border-left:2px solid var(--production);border-radius:4px;padding:9px;min-width:0}
+.living-accumulated span,.living-accumulated small{display:block;color:var(--muted);font-size:10px}
+.living-accumulated strong{display:block;color:var(--text);font-size:clamp(14px,1.2vw,20px);overflow-wrap:anywhere;line-height:1.35}
+.living-tag{font-size:9px;color:#c1b5e5;border:1px solid #5c5183;padding:3px 6px;white-space:nowrap}
+.factory-panel .factory-stage{min-height:clamp(465px,48vh,660px)}
+.factory-panel .panel-heading h2{font-size:18px}
+.stage-tools select{font-size:10px;border-color:#416078;background:#0d1e2ce8;color:#d3eaff;min-height:30px;padding:4px 7px;max-width:min(170px,100%);}
+.stage-tools #twin-fullscreen{color:#bfedff;border-color:#4b7898}
+.stage-virtual-clock{position:absolute;top:48px;right:8px;color:#d7ebfa;background:#091722df;border:1px solid #36556c;padding:5px 8px;font-size:10px;pointer-events:none;z-index:1;max-width:calc(100% - 16px);text-align:right;}
+.stage-tools{z-index:3}
+#twin-sector-context:not(:empty){border:1px solid #39516c;background:#0b1825;padding:9px;margin:9px 0;font-size:11px;color:#c4d4e7}
+#twin-sector-context b{display:block;color:var(--production);font-size:12px;margin-bottom:3px}
+#twin-sector-context p{margin:3px 0}
+.factory-panel:fullscreen,.factory-panel.living-fullscreen{box-sizing:border-box;width:100vw;height:100dvh;max-width:none;padding:14px;overflow:auto;background:#080d14;display:flex;flex-direction:column;z-index:9999;}
+.factory-panel.living-fullscreen{position:fixed;inset:0}
+.factory-panel:fullscreen .factory-stage,.factory-panel.living-fullscreen .factory-stage{flex:1;min-height:300px}
+.factory-panel:fullscreen .factory-caption,.factory-panel.living-fullscreen .factory-caption{font-size:11px}
+.factory-panel:fullscreen .twin-sector-strip,.factory-panel.living-fullscreen .twin-sector-strip{grid-template-columns:repeat(6,minmax(0,1fr))}
+.factory-panel:fullscreen .stage-tools,.factory-panel.living-fullscreen .stage-tools{max-width:calc(100% - 14px)}
+body.living-lock{overflow:hidden}
+@media(min-width:1500px){.executive-grid{grid-template-columns:minmax(170px,.57fr) minmax(560px,3.4fr) minmax(224px,.75fr)}.factory-panel .factory-stage{min-height:550px}}
+@media(max-width:1000px){.living-accumulated,.twin-comparison{grid-template-columns:repeat(3,minmax(0,1fr))}.factory-panel .factory-stage{min-height:455px}.stage-virtual-clock{top:78px}}
+@media(max-width:720px){.living-accumulated,.twin-comparison{grid-template-columns:repeat(2,minmax(0,1fr))}.living-clock-row{gap:7px;padding:7px}.living-results-heading{align-items:flex-start;flex-wrap:wrap}.factory-panel .factory-stage{min-height:470px}.stage-virtual-clock{top:auto;bottom:44px}.factory-panel:fullscreen .twin-sector-strip,.factory-panel.living-fullscreen .twin-sector-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.factory-panel:fullscreen,.factory-panel.living-fullscreen{padding:7px}}
+/* Keep operating controls directly above the factory; detailed totals follow the scene. */
+.twin-console{padding:10px 12px;margin-bottom:9px}
+.twin-console-heading{margin-bottom:6px}
+.twin-console-heading h2{font-size:15px}
+.twin-controls{gap:7px}
+.twin-control select,.twin-regimes button,.twin-play button{min-height:36px}
+.twin-control select,.twin-regimes button{padding:4px 9px}
+.twin-control #twin-reset{min-height:36px}
+.twin-days{margin-top:7px;gap:4px}
+.twin-days button{min-height:29px}
+.living-clock-row{margin:7px 0 2px;padding:6px 8px}
+.twin-note{margin-top:4px;font-size:10px}
+.living-results-panel{margin-top:15px}
+.stage-metrics{position:absolute;top:78px;right:8px;color:#cde9f8;background:#091722d9;border:1px solid #36556c;padding:6px 8px;font-size:10px;text-align:right;pointer-events:none;max-width:calc(100% - 16px);z-index:1;line-height:1.4}
+.stage-metrics:empty{display:none}
+@media(min-width:1500px){.factory-panel .factory-stage{min-height:490px}}
+@media(max-width:1000px){.stage-metrics{top:108px}}
+@media(max-width:720px){.stage-metrics{top:auto;bottom:73px;font-size:9px}}
+/* At Full HD, controls and calendar take just three compact rows. */
+@media(min-width:1500px){
+ .twin-console{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:6px 10px}
+ .twin-console-heading,.twin-controls,.twin-note{grid-column:1/-1;margin:0}
+ .twin-console-heading>div{display:flex;align-items:center;gap:14px}
+ .twin-console-heading p{margin:0}
+ .twin-days{grid-column:2;grid-row:3;align-self:stretch;margin:0}
+ .living-clock-row{grid-column:1;grid-row:3;margin:0}
+ .view[data-panel="executive"] .twin-controls{align-items:end}
+ html[data-active-view="executive"] .filters .filter-scope{flex:1 1 180px;max-width:410px;margin-left:6px}
+}
+.stage-tools .fullscreen-control{display:none}
+.factory-panel:fullscreen .fullscreen-control,.factory-panel.living-fullscreen .fullscreen-control{display:inline-block}

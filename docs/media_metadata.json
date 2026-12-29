@@ -1,0 +1,942 @@
+{
+  "html_sha256": "677c34adcdfd0c84f7112ccce9be35d8e7232193966c793794301e70e63607b3",
+  "source": "Actual offline Chromium compositor frames at their captured timing, resized proportionally to 1280×720 and resampled to 12fps; authentic interactions, close-up and fullscreen controls. Chromium CDP half-size viewport artifacts were cropped to their complete authentic content and resized; no actors or results fabricated.",
+  "gif": {
+    "width": 960,
+    "height": 540,
+    "frames": 148,
+    "duration_ms": 12330,
+    "bytes": 5062216,
+    "sha256": "467d4dc0a2aca885a579c3e45e2a5c89d603e26aaa06033111e51c853501edec"
+  },
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "frames": 260,
+    "duration_seconds": 21.666667,
+    "fps": 12,
+    "bytes": 2232027,
+    "sha256": "3171a6b64dd01cbfcc12ceb0b5e01e3aa5d52c4f927247c441125e66bd28fe68"
+  },
+  "cover_sha256": "eae1e5720d65aed8981add3b1b98d35afc46e67d8368975f99550052076f5053",
+  "segments": [
+    {
+      "segment": "6x1 projected week",
+      "frame_index": 0,
+      "clock": 600,
+      "phase": "work",
+      "running": 12,
+      "present": 29,
+      "regime": 44,
+      "good_acc": 1236,
+      "good_week": 27313
+    },
+    {
+      "segment": "6x1 whole factory on Monday",
+      "frame_index": 18,
+      "clock": 600,
+      "phase": "work",
+      "running": 12,
+      "present": 29,
+      "regime": 44,
+      "good_acc": 1236,
+      "good_week": 27313
+    },
+    {
+      "segment": "Montagem close-up / operating robot and workers",
+      "frame_index": 61,
+      "clock": 600,
+      "phase": "work",
+      "running": 12,
+      "present": 29,
+      "regime": 44,
+      "good_acc": 1236,
+      "good_week": 27313
+    },
+    {
+      "segment": "6x1 Saturday operating",
+      "frame_index": 118,
+      "clock": 7680,
+      "phase": "work",
+      "running": 12,
+      "present": 29,
+      "regime": 44,
+      "good_acc": 25429,
+      "good_week": 27313
+    },
+    {
+      "segment": "6x1 Saturday same clock before scale change",
+      "frame_index": 147,
+      "clock": 7680,
+      "phase": "work",
+      "running": 12,
+      "present": 29,
+      "regime": 44,
+      "good_acc": 25429,
+      "good_week": 27313
+    },
+    {
+      "segment": "5x2 same Saturday rest",
+      "frame_index": 161,
+      "clock": 7680,
+      "phase": "rest",
+      "running": 0,
+      "present": 0,
+      "regime": 40,
+      "good_acc": 24830,
+      "good_week": 24830
+    },
+    {
+      "segment": "5x2 Monday resumes",
+      "frame_index": 197,
+      "clock": 600,
+      "phase": "work",
+      "running": 12,
+      "present": 29,
+      "regime": 40,
+      "good_acc": 1236,
+      "good_week": 24830
+    },
+    {
+      "segment": "5x2 projected week",
+      "frame_index": 240,
+      "clock": 974.8680000000167,
+      "phase": "work",
+      "running": 12,
+      "present": 29,
+      "regime": 40,
+      "good_acc": 3108,
+      "good_week": 24830
+    }
+  ],
+  "animated_frames_captured": 79,
+  "unique_compositor_frames": 73,
+  "motion_diagnostics_distinct_samples": {
+    "forkliftZ": 38,
+    "worker": 46,
+    "walkingWorker": 46,
+    "robot": 45,
+    "conveyor": 46
+  },
+  "playback_segments": [
+    {
+      "segment": "6x1 whole factory motion",
+      "source_frames": 18,
+      "unique_source_frames": 17,
+      "actual_capture_seconds": 2.6116302013397217,
+      "video_seconds": 3,
+      "samples": [
+        {
+          "minute": 628.8359999999777,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -4.46848749999784,
+            "worker": -0.4603000511106754,
+            "walkingWorker": 0.07726787611501425,
+            "robot": -0.21743432799011553,
+            "conveyor": 4.653439999999112
+          },
+          "animationCount": 10
+        },
+        {
+          "minute": 643.2239999999945,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -6.040187499997846,
+            "worker": -0.42422413132613457,
+            "walkingWorker": 0.5112600463249183,
+            "robot": -0.11530857041098946,
+            "conveyor": 5.302399999999107
+          },
+          "animationCount": 13
+        },
+        {
+          "minute": 672.0359999999777,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -8.653487499997826,
+            "worker": -0.6343424020888007,
+            "walkingWorker": -0.5098388628879597,
+            "robot": 0.1412561989665085,
+            "conveyor": 6.381439999999106
+          },
+          "animationCount": 16
+        },
+        {
+          "minute": 686.4959999999777,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -10.88781249999677,
+            "worker": -0.8387335864295988,
+            "walkingWorker": -0.20057987151981346,
+            "robot": 0.2287349956682095,
+            "conveyor": 7.303999999998663
+          },
+          "animationCount": 19
+        },
+        {
+          "minute": 716.4239999999945,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -12.953574999999462,
+            "worker": -0.8186837990728415,
+            "walkingWorker": -0.02381581644687995,
+            "robot": 0.11587328551985257,
+            "conveyor": 8.156959999999778
+          },
+          "animationCount": 22
+        },
+        {
+          "minute": 744.0359999999778,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -13.3,
+            "worker": -0.5378064472703415,
+            "walkingWorker": 0.5148333732697492,
+            "robot": -0.15351446149740183,
+            "conveyor": 9.301759999998662
+          },
+          "animationCount": 26
+        },
+        {
+          "minute": 772.8839999999946,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -13.3,
+            "worker": -0.42379086606719085,
+            "walkingWorker": -0.051124639599365786,
+            "robot": -0.2297487394193363,
+            "conveyor": 10.023199999998887
+          },
+          "animationCount": 28
+        },
+        {
+          "minute": 787.2359999999778,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -13.3,
+            "worker": -0.5252143461561156,
+            "walkingWorker": -0.13193299754931534,
+            "robot": -0.12121784616204044,
+            "conveyor": 10.98943999999911
+          },
+          "animationCount": 31
+        },
+        {
+          "minute": 816.0239999999945,
+          "running": 0,
+          "phase": "exit",
+          "motion": {
+            "forkliftZ": -12.230112500002146,
+            "worker": -0.009114326500083777,
+            "walkingWorker": 0.009445756554632277,
+            "robot": 0,
+            "conveyor": 11.941759999999114
+          },
+          "animationCount": 35
+        },
+        {
+          "minute": 861.4079999999889,
+          "running": 0,
+          "phase": "entry",
+          "motion": {
+            "forkliftZ": -12.230112500002146,
+            "worker": 0.001410701633564749,
+            "walkingWorker": -0.0014619998747852849,
+            "robot": 0,
+            "conveyor": 11.941759999999114
+          },
+          "animationCount": 38
+        },
+        {
+          "minute": 905.1119999999833,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -6.166512500002174,
+            "worker": -0.510476545704956,
+            "walkingWorker": 0.5628341925567482,
+            "robot": -0.023733002401192416,
+            "conveyor": 14.445439999999103
+          },
+          "animationCount": 41
+        },
+        {
+          "minute": 931.6679999999889,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -2.9254625000032615,
+            "worker": -0.4762828414082949,
+            "walkingWorker": -0.3451632993608754,
+            "robot": -0.22999811709365506,
+            "conveyor": 15.783679999998654
+          },
+          "animationCount": 43
+        },
+        {
+          "minute": 945.6359999999777,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 0.8084874999978311,
+            "worker": -0.8348448645836651,
+            "walkingWorker": -0.5299413592705009,
+            "robot": 0.029474575864294444,
+            "conveyor": 17.325439999999105
+          },
+          "animationCount": 46
+        },
+        {
+          "minute": 974.4359999999776,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 3.598487499997834,
+            "worker": -0.7666940153688884,
+            "walkingWorker": -0.3565814934682126,
+            "robot": 0.22646293729438485,
+            "conveyor": 18.477439999999106
+          },
+          "animationCount": 49
+        }
+      ]
+    },
+    {
+      "segment": "6x1 Montagem close-up active playback",
+      "source_frames": 14,
+      "unique_source_frames": 14,
+      "actual_capture_seconds": 3.7225141525268555,
+      "video_seconds": 4.2,
+      "samples": [
+        {
+          "minute": 614.4240000000224,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -3.0723250000021682,
+            "worker": -0.588716036595703,
+            "walkingWorker": -0.5698165351382075,
+            "robot": -0.21960510438940756,
+            "conveyor": 4.076960000000891
+          },
+          "animationCount": 58
+        },
+        {
+          "minute": 643.2240000000223,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -6.2506000000021675,
+            "worker": -0.43014555515684305,
+            "walkingWorker": 0.43175313024740597,
+            "robot": -0.09580064136032174,
+            "conveyor": 5.389280000000891
+          },
+          "animationCount": 62
+        },
+        {
+          "minute": 672.0360000000055,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -8.653487500000546,
+            "worker": -0.6343424020891053,
+            "walkingWorker": -0.5098388628871338,
+            "robot": 0.14125619896673033,
+            "conveyor": 6.381440000000222
+          },
+          "animationCount": 65
+        },
+        {
+          "minute": 686.4240000000223,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -10.047325000002157,
+            "worker": -0.7806617683322892,
+            "walkingWorker": 0.30825749121104346,
+            "robot": 0.22125373753663205,
+            "conveyor": 6.95696000000089
+          },
+          "animationCount": 66
+        },
+        {
+          "minute": 715.2240000000222,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -12.83732500000216,
+            "worker": -0.8260582659134256,
+            "walkingWorker": -0.1030529194497379,
+            "robot": 0.12619310264741182,
+            "conveyor": 8.108960000000888
+          },
+          "animationCount": 69
+        },
+        {
+          "minute": 744.0240000000222,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -13.3,
+            "worker": -0.5478710498313469,
+            "walkingWorker": 0.48214941346424234,
+            "robot": -0.14567909176837135,
+            "conveyor": 9.260960000000885
+          },
+          "animationCount": 72
+        },
+        {
+          "minute": 758.412000000011,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -13.3,
+            "worker": -0.43905841899699893,
+            "walkingWorker": 0.25038443181414805,
+            "robot": -0.2227323786673632,
+            "conveyor": 9.836480000000439
+          },
+          "animationCount": 74
+        },
+        {
+          "minute": 787.2240000000221,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -13.3,
+            "worker": -0.5251017580713951,
+            "walkingWorker": -0.13270919758121574,
+            "robot": -0.12132099282137636,
+            "conveyor": 10.98896000000088
+          },
+          "animationCount": 77
+        },
+        {
+          "minute": 816.4560000000054,
+          "running": 0,
+          "phase": "exit",
+          "motion": {
+            "forkliftZ": -12.221975000001112,
+            "worker": 0.01860170811559631,
+            "walkingWorker": -0.019278133865254354,
+            "robot": 0,
+            "conveyor": 11.945119999999541
+          },
+          "animationCount": 80
+        },
+        {
+          "minute": 864.3240000000221,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -12.221975000001112,
+            "worker": 0.3482958550599795,
+            "walkingWorker": -0.3609611588803423,
+            "robot": 0,
+            "conveyor": 11.945119999999541
+          },
+          "animationCount": 82
+        },
+        {
+          "minute": 962.412000000011,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -3.103325000001105,
+            "worker": -0.4635003829704504,
+            "walkingWorker": -0.4336972244929469,
+            "robot": -0.22932370890254622,
+            "conveyor": 15.710239999999544
+          },
+          "animationCount": 87
+        },
+        {
+          "minute": 986.0039999999942,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 4.71913749999943,
+            "worker": -0.6477605302839121,
+            "walkingWorker": 0.3556230193029933,
+            "robot": 0.21735127682407077,
+            "conveyor": 18.940159999999764
+          },
+          "animationCount": 91
+        },
+        {
+          "minute": 999.972000000011,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 6.072287500001064,
+            "worker": -0.504573125355412,
+            "walkingWorker": 0.07576931391304766,
+            "robot": 0.13424890100498868,
+            "conveyor": 19.49888000000044
+          },
+          "animationCount": 92
+        },
+        {
+          "minute": 1028.7839999999942,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 8.863449999999442,
+            "worker": -0.4505081437611859,
+            "walkingWorker": -0.42644822256930665,
+            "robot": -0.13808278362775256,
+            "conveyor": -20.34864000000023
+          },
+          "animationCount": 94
+        },
+        {
+          "minute": 1057.7760000000053,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 10.25728750000107,
+            "worker": -0.5711138822983541,
+            "walkingWorker": -0.5544498109609509,
+            "robot": -0.22012939059154443,
+            "conveyor": -19.773119999999558
+          },
+          "animationCount": 96
+        },
+        {
+          "minute": 1072.403999999994,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 13.089137499999417,
+            "worker": -0.8401854786986294,
+            "walkingWorker": -0.05479301237643405,
+            "robot": -0.12587880464487466,
+            "conveyor": -18.60384000000024
+          },
+          "animationCount": 99
+        },
+        {
+          "minute": 1100.7720000000108,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 15.83728750000104,
+            "worker": -0.7605777359827943,
+            "walkingWorker": -0.5147039033041811,
+            "robot": 0.14256631427118657,
+            "conveyor": -17.46911999999957
+          },
+          "animationCount": 102
+        }
+      ]
+    },
+    {
+      "segment": "6x1 Saturday actual playback",
+      "source_frames": 11,
+      "unique_source_frames": 10,
+      "actual_capture_seconds": 1.1721839904785156,
+      "video_seconds": 1.6,
+      "samples": [
+        {
+          "minute": 7694.772000000011,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 8.518962499998999,
+            "worker": -0.49047522437934943,
+            "walkingWorker": 0.5615017622610338,
+            "robot": 0.2290587015413453,
+            "conveyor": 0.2908800000004135
+          },
+          "animationCount": 109
+        },
+        {
+          "minute": 7723.223999999994,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 5.756862500002242,
+            "worker": -0.7780440714647103,
+            "walkingWorker": -0.5699595595601702,
+            "robot": 0.051599174718824,
+            "conveyor": 1.4313599999990743
+          },
+          "animationCount": 114
+        },
+        {
+          "minute": 7752.0839999999935,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 2.9668625000006195,
+            "worker": -0.8278414525043832,
+            "walkingWorker": 0.5549483065931583,
+            "robot": -0.1984018659602542,
+            "conveyor": 2.583359999999743
+          },
+          "animationCount": 118
+        },
+        {
+          "minute": 7766.436000000004,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 1.1033750000017832,
+            "worker": -0.6535190671242881,
+            "walkingWorker": -0.4478124054815964,
+            "robot": -0.21863557315319662,
+            "conveyor": 3.352799999999263
+          },
+          "animationCount": 121
+        },
+        {
+          "minute": 7810.463999999993,
+          "running": 0,
+          "phase": "entry",
+          "motion": {
+            "forkliftZ": -0.05912499999826082,
+            "worker": -0.30733651744775964,
+            "walkingWorker": 0.3185123908094963,
+            "robot": 0,
+            "conveyor": 3.8327999999992812
+          },
+          "animationCount": 125
+        },
+        {
+          "minute": 7857.192000000009,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -4.3917624999998495,
+            "worker": -0.561084591782601,
+            "walkingWorker": -0.34396484097336416,
+            "robot": 0.21750959831578717,
+            "conveyor": 5.621759999999938
+          },
+          "animationCount": 129
+        },
+        {
+          "minute": 7876.536000000004,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -9.089425000000286,
+            "worker": -0.8344310005225611,
+            "walkingWorker": -0.012557031304823066,
+            "robot": -0.05264075235780122,
+            "conveyor": 7.561440000000118
+          },
+          "animationCount": 132
+        }
+      ]
+    },
+    {
+      "segment": "5x2 Saturday actual rest playback",
+      "source_frames": 18,
+      "unique_source_frames": 15,
+      "actual_capture_seconds": 1.5787301063537598,
+      "video_seconds": 1.8,
+      "samples": [
+        {
+          "minute": 7694.4239999999945,
+          "running": 0,
+          "phase": "rest",
+          "motion": {
+            "forkliftZ": 9.950000000000028,
+            "worker": 0,
+            "walkingWorker": 0,
+            "robot": 0,
+            "conveyor": -0.30000000000001137
+          },
+          "animationCount": 136
+        },
+        {
+          "minute": 7723.223999999995,
+          "running": 0,
+          "phase": "rest",
+          "motion": {
+            "forkliftZ": 9.950000000000028,
+            "worker": 0,
+            "walkingWorker": 0,
+            "robot": 0,
+            "conveyor": -0.30000000000001137
+          },
+          "animationCount": 136
+        },
+        {
+          "minute": 7752.431999999983,
+          "running": 0,
+          "phase": "rest",
+          "motion": {
+            "forkliftZ": 9.950000000000028,
+            "worker": 0,
+            "walkingWorker": 0,
+            "robot": 0,
+            "conveyor": -0.30000000000001137
+          },
+          "animationCount": 136
+        },
+        {
+          "minute": 7780.836000000006,
+          "running": 0,
+          "phase": "rest",
+          "motion": {
+            "forkliftZ": 9.950000000000028,
+            "worker": 0,
+            "walkingWorker": 0,
+            "robot": 0,
+            "conveyor": -0.30000000000001137
+          },
+          "animationCount": 136
+        },
+        {
+          "minute": 7795.236000000005,
+          "running": 0,
+          "phase": "rest",
+          "motion": {
+            "forkliftZ": 9.950000000000028,
+            "worker": 0,
+            "walkingWorker": 0,
+            "robot": 0,
+            "conveyor": -0.30000000000001137
+          },
+          "animationCount": 136
+        },
+        {
+          "minute": 7824.011999999982,
+          "running": 0,
+          "phase": "rest",
+          "motion": {
+            "forkliftZ": 9.950000000000028,
+            "worker": 0,
+            "walkingWorker": 0,
+            "robot": 0,
+            "conveyor": -0.30000000000001137
+          },
+          "animationCount": 136
+        },
+        {
+          "minute": 7852.823999999993,
+          "running": 0,
+          "phase": "rest",
+          "motion": {
+            "forkliftZ": 9.950000000000028,
+            "worker": 0,
+            "walkingWorker": 0,
+            "robot": 0,
+            "conveyor": -0.30000000000001137
+          },
+          "animationCount": 136
+        },
+        {
+          "minute": 7881.611999999982,
+          "running": 0,
+          "phase": "rest",
+          "motion": {
+            "forkliftZ": 9.950000000000028,
+            "worker": 0,
+            "walkingWorker": 0,
+            "robot": 0,
+            "conveyor": -0.30000000000001137
+          },
+          "animationCount": 136
+        },
+        {
+          "minute": 7896.023999999993,
+          "running": 0,
+          "phase": "rest",
+          "motion": {
+            "forkliftZ": 9.950000000000028,
+            "worker": 0,
+            "walkingWorker": 0,
+            "robot": 0,
+            "conveyor": -0.30000000000001137
+          },
+          "animationCount": 136
+        }
+      ]
+    },
+    {
+      "segment": "5x2 Monday motion",
+      "source_frames": 18,
+      "unique_source_frames": 17,
+      "actual_capture_seconds": 2.7420639991760254,
+      "video_seconds": 3,
+      "samples": [
+        {
+          "minute": 614.4239999999944,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -3.0723249999994486,
+            "worker": -0.5887160365960017,
+            "walkingWorker": -0.5698165351382548,
+            "robot": -0.21960510438932365,
+            "conveyor": 4.076959999999776
+          },
+          "animationCount": 141
+        },
+        {
+          "minute": 644.1120000000112,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -5.948350000001082,
+            "worker": -0.42243358432391387,
+            "walkingWorker": 0.535952694090947,
+            "robot": -0.12350360508462008,
+            "conveyor": 5.26448000000045
+          },
+          "animationCount": 145
+        },
+        {
+          "minute": 672.5760000000056,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -8.705800000000528,
+            "worker": -0.6402817782357192,
+            "walkingWorker": -0.49278053799303073,
+            "robot": 0.1455269506074028,
+            "conveyor": 6.403040000000221
+          },
+          "animationCount": 149
+        },
+        {
+          "minute": 700.8239999999944,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -11.442324999999457,
+            "worker": -0.8572901998359279,
+            "walkingWorker": 0.17290914299496235,
+            "robot": 0.21552376896412348,
+            "conveyor": 7.532959999999775
+          },
+          "animationCount": 152
+        },
+        {
+          "minute": 715.2960000000055,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -12.844300000000537,
+            "worker": -0.8256344278905313,
+            "walkingWorker": -0.09834024118800842,
+            "robot": 0.12558354247758988,
+            "conveyor": 8.111840000000221
+          },
+          "animationCount": 154
+        },
+        {
+          "minute": 744.4799999999999,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -13.3,
+            "worker": -0.5433403937084741,
+            "walkingWorker": 0.49763384165765945,
+            "robot": -0.14921914909985468,
+            "conveyor": 9.279199999999992
+          },
+          "animationCount": 158
+        },
+        {
+          "minute": 772.8360000000055,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -13.3,
+            "worker": -0.42994934471421853,
+            "walkingWorker": -0.5368390113212039,
+            "robot": -0.21339227528181692,
+            "conveyor": 10.413440000000218
+          },
+          "animationCount": 161
+        },
+        {
+          "minute": 787.4280000000166,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -13.3,
+            "worker": -0.6076665585963605,
+            "walkingWorker": 0.3685191751370996,
+            "robot": -0.04614850965335021,
+            "conveyor": 11.310560000000429
+          },
+          "animationCount": 164
+        },
+        {
+          "minute": 867.3239999999943,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -11.825562500000581,
+            "worker": 0.5117855197278433,
+            "walkingWorker": -0.530395902263401,
+            "robot": 0,
+            "conveyor": 12.10879999999976
+          },
+          "animationCount": 168
+        },
+        {
+          "minute": 917.8799999999999,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -4.463450000000568,
+            "worker": -0.4204267144863928,
+            "walkingWorker": -0.3399148857004064,
+            "robot": -0.17676768632743656,
+            "conveyor": 15.148639999999766
+          },
+          "animationCount": 172
+        },
+        {
+          "minute": 931.2480000000166,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": -0.5853499999983924,
+            "worker": -0.7192497301877687,
+            "walkingWorker": -0.15167227562692584,
+            "robot": -0.1111375166063654,
+            "conveyor": 16.749920000000664
+          },
+          "animationCount": 175
+        },
+        {
+          "minute": 960.0839999999943,
+          "running": 12,
+          "phase": "work",
+          "motion": {
+            "forkliftZ": 2.516199999998351,
+            "worker": -0.842760514704207,
+            "walkingWorker": 0.433063094049662,
+            "robot": 0.180710537795692,
+            "conveyor": 18.03055999999932
+          },
+          "animationCount": 179
+        }
+      ]
+    }
+  ],
+  "page_errors": [],
+  "external_requests": [],
+  "normalization": {
+    "frames_verified": 260,
+    "half_size_black_padded_frames_restored": 163,
+    "remaining_padded_frames": 0
+  }
+}

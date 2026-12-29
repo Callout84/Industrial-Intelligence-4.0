@@ -1,0 +1,549 @@
+{
+  "html_sha256": "952f9c888c16a13979611bae7a42754eb54237d00a441c392d9cd59f09799df3",
+  "date": "2026-12-29T10:57:39.674933+00:00",
+  "passed": 88,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "SQLite integrity_check",
+      "pass": true
+    },
+    {
+      "name": "SQLite foreign_key_check",
+      "pass": true
+    },
+    {
+      "name": "12 autonomous equipment IDs",
+      "pass": true
+    },
+    {
+      "name": "Historical period before workforce transition",
+      "pass": true
+    },
+    {
+      "name": "Full workday × machine coverage",
+      "pass": true
+    },
+    {
+      "name": "Unique machine-day keys",
+      "pass": true
+    },
+    {
+      "name": "Every date references calendar and equipment",
+      "pass": true
+    },
+    {
+      "name": "No weekend outside historical calendar",
+      "pass": true
+    },
+    {
+      "name": "Full workday × employee coverage",
+      "pass": true
+    },
+    {
+      "name": "Unique employee-day keys",
+      "pass": true
+    },
+    {
+      "name": "Nonnegative valid working time and attendance chain",
+      "pass": true
+    },
+    {
+      "name": "Production count identity and nonnegative amounts",
+      "pass": true
+    },
+    {
+      "name": "Ideal run hours do not exceed actual run hours",
+      "pass": true
+    },
+    {
+      "name": "No operating history misrepresented as live",
+      "pass": true
+    },
+    {
+      "name": "Independent downtime balance",
+      "pass": true
+    },
+    {
+      "name": "Independent revenue and material costs",
+      "pass": true
+    },
+    {
+      "name": "Daily financial reconciliation",
+      "pass": true
+    },
+    {
+      "name": "Employee payroll matches allocated historical costs",
+      "pass": true
+    },
+    {
+      "name": "Aggregate availability, performance, quality and OEE physically bounded",
+      "pass": true,
+      "detail": {
+        "availability_pct": 89.89528165813299,
+        "performance_pct": 87.13028826722152,
+        "quality_pct": 98.18440082780988,
+        "oee_pct": 76.9039315120846,
+        "mtbf_hours": 292.35084539969836,
+        "mttr_hours": 1.5760570135746605,
+        "cost_per_good_unit": 14.440067352964848,
+        "margin_pct": 43.321353152377334,
+        "rejection_pct": 1.8155991721901217,
+        "units_good": 5578819,
+        "planned_hours": 215616.0,
+        "production_units": 5681981,
+        "revenue": 142132049.0,
+        "cost": 80558522.11
+      }
+    },
+    {
+      "name": "Monthly payload reconciles to SQLite in every additive field",
+      "pass": true,
+      "detail": {
+        "rows": 564,
+        "fields": 20,
+        "bad": []
+      }
+    },
+    {
+      "name": "Bronze→Silver record count and five explicit quarantines",
+      "pass": true,
+      "detail": {
+        "bronze": 14705,
+        "silver": 14700,
+        "rejected": 5
+      }
+    },
+    {
+      "name": "Silver composite keys unique and all essential fields populated",
+      "pass": true
+    },
+    {
+      "name": "Excel report opens with 9 analytical sheets and expected rows",
+      "pass": true,
+      "detail": [
+        "Executivo",
+        "Equipamentos",
+        "Producao_mensal",
+        "KPIs",
+        "Forca_trabalho",
+        "Equipes_mensal",
+        "Sensores_90dias",
+        "Rejeitados",
+        "Controles_SQL"
+      ]
+    },
+    {
+      "name": "Excel monthly good production exactly matches SQLite",
+      "pass": true
+    },
+    {
+      "name": "Baseline three educational regimes",
+      "pass": true
+    },
+    {
+      "name": "Baseline scenario preserves nominal weekly salary",
+      "pass": true,
+      "detail": [
+        43200.0,
+        43200.0,
+        43200.0
+      ]
+    },
+    {
+      "name": "Scenario speed calibration equals independent historical produced units per run hour / mean nominal rate",
+      "pass": true
+    },
+    {
+      "name": "Independent scenario capacity, headcount and finance formulas",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Scenario search uses only model-feasible recommendations",
+      "pass": true
+    },
+    {
+      "name": "UCI source checksum and CC-BY 4.0 license",
+      "pass": true
+    },
+    {
+      "name": "UCI classification features exclude identifier and outcome leakage",
+      "pass": true
+    },
+    {
+      "name": "UCI purged ordered splits are disjoint",
+      "pass": true
+    },
+    {
+      "name": "Model selection matches highest development F1",
+      "pass": true
+    },
+    {
+      "name": "UCI holdout labels match original benchmark and only claimed interval",
+      "pass": true
+    },
+    {
+      "name": "UCI holdout precision, recall, F1 and confusion matrix independently reproduced",
+      "pass": true,
+      "detail": {
+        "tn": 1955,
+        "tp": 23,
+        "fn": 16,
+        "fp": 6,
+        "precision": 0.7931034482758621,
+        "recall": 0.5897435897435898,
+        "f1": 0.6764705882352942
+      }
+    },
+    {
+      "name": "NASA C-MAPSS development engine IDs do not overlap training",
+      "pass": true
+    },
+    {
+      "name": "NASA C-MAPSS model selected on development RMSE, not final holdout",
+      "pass": true
+    },
+    {
+      "name": "NASA unspecified license: no raw engine dataset redistributed",
+      "pass": true
+    },
+    {
+      "name": "Benchmark output does not contain Asterion machine IDs",
+      "pass": true
+    },
+    {
+      "name": "OR-Tools fixed-shift assignments reconcile and SimPy queue balances in all regimes",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Offline file:// HTML initialized",
+      "pass": true
+    },
+    {
+      "name": "Educational provenance permanently visible",
+      "pass": true
+    },
+    {
+      "name": "Titanium dark design palette applied",
+      "pass": true
+    },
+    {
+      "name": "Initial UI historical data maps to exact SQLite-export rows",
+      "pass": true,
+      "detail": {
+        "rows": 132,
+        "summary": {
+          "rows": 132,
+          "planned_hours": 50304,
+          "staffed_hours": 47884,
+          "run_hours": 45732.1943,
+          "downtime_hours": 4571.805699999999,
+          "failures": 154,
+          "repair_hours": 241.2786,
+          "demand_units": 1711630,
+          "planned_units": 1615046,
+          "produced_units": 1341363,
+          "good_units": 1317077,
+          "rejected_units": 24286,
+          "ideal_hours": 39869.65486600001,
+          "labor_cost_brl": 2057890.8000000026,
+          "material_cost_brl": 15218646,
+          "energy_cost_brl": 356009.4299999998,
+          "maintenance_cost_brl": 134254.09000000003,
+          "overhead_cost_brl": 1207296,
+          "revenue_brl": 33549707,
+          "cost_brl": 18974096.319999997,
+          "margin_brl": 14575610.68,
+          "availability_pct": 90.91164579357508,
+          "performance_pct": 87.18071694626735,
+          "quality_pct": 98.18945356327855,
+          "oee_pct": 77.82243211372955,
+          "rejection_pct": 1.8105464367214543,
+          "coverage_pct": 95.18924936386769,
+          "fulfillment_pct": 76.94869802468992,
+          "mtbf": 296.96230064935065,
+          "mttr": 1.566744155844156,
+          "unit_cost": 14.406216432296667,
+          "margin_pct": 43.44482257326421,
+          "temperature_c": 59.030696678321675,
+          "vibration_mm_s": 2.024401806526807,
+          "power_kw": 8.740983682983682,
+          "deficit_units": 394553,
+          "idle_hours": 4571.805699999997
+        }
+      }
+    },
+    {
+      "name": "3D renderer actual WebGL canvas visible",
+      "pass": true
+    },
+    {
+      "name": "Desktop sidebar collapses and expands with focusable controls",
+      "pass": true,
+      "detail": {
+        "expanded": 206,
+        "collapsed": 70,
+        "restored": 206
+      }
+    },
+    {
+      "name": "Camera top/detail/isometric controls change rendered scene",
+      "pass": true,
+      "detail": {
+        "unique_images": 3
+      }
+    },
+    {
+      "name": "Actual drag rotates rendered factory",
+      "pass": true
+    },
+    {
+      "name": "Actual wheel zoom changes rendered factory",
+      "pass": true
+    },
+    {
+      "name": "2D fallback accessible with 12 machine tiles",
+      "pass": true
+    },
+    {
+      "name": "Real 2D machine click changes inspector with historical metrics",
+      "pass": true,
+      "detail": "Fresadora 03"
+    },
+    {
+      "name": "3D restored after 2D view",
+      "pass": true
+    },
+    {
+      "name": "Real raycast click on projected WebGL machine changes inspector",
+      "pass": true
+    },
+    {
+      "name": "Historical 3D machine states equal selected historical payload statuses",
+      "pass": true
+    },
+    {
+      "name": "Default UI KPI values independently match Jan–Nov 2026 SQLite facts",
+      "pass": true
+    },
+    {
+      "name": "Interactive Plotly legend hides and restores real trace",
+      "pass": true
+    },
+    {
+      "name": "Actual Plotly PNG download opens and dimensions are nonzero",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "name": "Month+line filters select exact 12 historical rows",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "name": "Asset filter exact three months",
+      "pass": true
+    },
+    {
+      "name": "Actual CSV export matches active historical recorte",
+      "pass": true,
+      "detail": {
+        "rows": 3,
+        "columns": 27
+      }
+    },
+    {
+      "name": "Navigation module: executive",
+      "pass": true,
+      "detail": {
+        "visible_panels": 1,
+        "charts": 2
+      }
+    },
+    {
+      "name": "Navigation module: workforce",
+      "pass": true,
+      "detail": {
+        "visible_panels": 1,
+        "charts": 3
+      }
+    },
+    {
+      "name": "Navigation module: production",
+      "pass": true,
+      "detail": {
+        "visible_panels": 1,
+        "charts": 3
+      }
+    },
+    {
+      "name": "Navigation module: sensors",
+      "pass": true,
+      "detail": {
+        "visible_panels": 1,
+        "charts": 4
+      }
+    },
+    {
+      "name": "Navigation module: maintenance",
+      "pass": true,
+      "detail": {
+        "visible_panels": 1,
+        "charts": 4
+      }
+    },
+    {
+      "name": "Navigation module: quality",
+      "pass": true,
+      "detail": {
+        "visible_panels": 1,
+        "charts": 3
+      }
+    },
+    {
+      "name": "Navigation module: economics",
+      "pass": true,
+      "detail": {
+        "visible_panels": 1,
+        "charts": 3
+      }
+    },
+    {
+      "name": "Navigation module: governance",
+      "pass": true,
+      "detail": {
+        "visible_panels": 1,
+        "charts": 0
+      }
+    },
+    {
+      "name": "Bundled browser model numerically matches independent regime JSON",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Live staffing control changes capacity, coverage and calculated scenario",
+      "pass": true,
+      "detail": {
+        "default": 94.94360344315821,
+        "new": 15.823933907193036
+      }
+    },
+    {
+      "name": "Factory scenario mode switches visibly to hypothetical state",
+      "pass": true
+    },
+    {
+      "name": "All 12 3D meshes update to calculated critical state",
+      "pass": true
+    },
+    {
+      "name": "Scenario executive KPI displays recalculated weekly output with separate label",
+      "pass": true,
+      "detail": {
+        "displayed": "4,34 mil",
+        "expected": "4,34 mil"
+      }
+    },
+    {
+      "name": "Hypothetical severe understaffing changes factory 2D state",
+      "pass": true
+    },
+    {
+      "name": "Workforce controls switch 40h and historical 44h, salary preserved",
+      "pass": true
+    },
+    {
+      "name": "42h 5x2 without assumed collective agreement flagged invalid",
+      "pass": true
+    },
+    {
+      "name": "Optimization control produces output",
+      "pass": true,
+      "detail": "Nenhuma alternativa admissível atingiu as duas metas; mostra maior atendimento válido (se houver). 246 combinações. Sugestão: 7 contratações · 30,0% automação · 4,0h extras · R$ 46"
+    },
+    {
+      "name": "Actual scenario JSON export is parseable and substantive",
+      "pass": true,
+      "detail": [
+        "educational",
+        "model",
+        "inputs",
+        "result",
+        "strategies"
+      ]
+    },
+    {
+      "name": "Zero JavaScript exceptions or console errors in offline desktop",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "console": []
+      }
+    },
+    {
+      "name": "Zero external network requests in offline desktop",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Responsive viewport 1280 without horizontal overflow",
+      "pass": true,
+      "detail": {
+        "viewport": 1280,
+        "scroll": 1280
+      }
+    },
+    {
+      "name": "Compact 1280 sidebar can expand without overflow then restore",
+      "pass": true,
+      "detail": {
+        "compact": 70,
+        "expanded": 206,
+        "transient_scroll_250ms": 1280,
+        "settled_scroll_700ms": 1280,
+        "overflow": false
+      }
+    },
+    {
+      "name": "Responsive viewport 768 without horizontal overflow",
+      "pass": true,
+      "detail": {
+        "viewport": 768,
+        "scroll": 768
+      }
+    },
+    {
+      "name": "Responsive viewport 390 without horizontal overflow",
+      "pass": true,
+      "detail": {
+        "viewport": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Automatic 2D fallback when WebGL unavailable",
+      "pass": true
+    },
+    {
+      "name": "Real mobile touch selects equipment with no exceptions",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Sensors visualization remains functional without WebGL",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTML bytes unchanged during independently executed QA",
+      "pass": true,
+      "detail": "952f9c888c16a13979611bae7a42754eb54237d00a441c392d9cd59f09799df3"
+    }
+  ]
+}

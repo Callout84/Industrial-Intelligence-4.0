@@ -1,0 +1,7 @@
+{
+  "scenarios": 2250,
+  "frames": 258000,
+  "invalid": 450,
+  "cases": "40/42/44h; 1–3 shifts; staffing/automation/absence/overtime extremes",
+  "assertions": "Exact weekly totals, shift window constraints, monotonic accumulations, rest/entry/exit paused material flow, staffed active cells, invalid cases disabled."
+}

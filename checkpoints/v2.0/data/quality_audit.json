@@ -1,0 +1,85 @@
+{
+  "company": "Asterion Componentes Industriais",
+  "synthetic": true,
+  "seed": 42,
+  "start_date": "2023-01-01",
+  "end_date": "2026-11-30",
+  "machine_count": 12,
+  "employees": 60,
+  "workdays": 1225,
+  "months": 47,
+  "bronze_rows": 14705,
+  "silver_rows": 14700,
+  "rejected_rows": 5,
+  "workforce_rows": 73500,
+  "gold_rows": 564,
+  "duplicate_keys_before": 3,
+  "reasons": {
+    "chave composta duplicada": 1,
+    "campo obrigatório nulo": 1,
+    "data inválida ou dia sem expediente": 1,
+    "equipamento inexistente": 1,
+    "quantidade negativa": 1
+  },
+  "sql_checks": [
+    {
+      "check_name": "foreign_keys",
+      "violations": 0
+    },
+    {
+      "check_name": "production_balance",
+      "violations": 0
+    },
+    {
+      "check_name": "hours_balance",
+      "violations": 0
+    },
+    {
+      "check_name": "staffed_vs_attendance",
+      "violations": 0
+    },
+    {
+      "check_name": "scheduled_hours",
+      "violations": 0
+    },
+    {
+      "check_name": "cost_balance",
+      "violations": 0
+    },
+    {
+      "check_name": "margin_balance",
+      "violations": 0
+    },
+    {
+      "check_name": "unit_material_revenue",
+      "violations": 0
+    },
+    {
+      "check_name": "performance_capacity",
+      "violations": 0
+    },
+    {
+      "check_name": "payroll_reconciliation",
+      "violations": 0
+    },
+    {
+      "check_name": "employee_roles",
+      "violations": 0
+    },
+    {
+      "check_name": "wrong_workday",
+      "violations": 0
+    },
+    {
+      "check_name": "machine_day_coverage",
+      "violations": 0
+    },
+    {
+      "check_name": "employee_day_coverage",
+      "violations": 0
+    }
+  ],
+  "sqlite_integrity": "ok",
+  "missing_silver": 0,
+  "rejected_records_path": "data/silver/rejected_machine_day.csv"
+}

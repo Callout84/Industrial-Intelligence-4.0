@@ -1,0 +1,12 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 12,
+  "frames": 156,
+  "duration_ms": 13000,
+  "bytes": 2042507,
+  "html_sha256": "952f9c888c16a13979611bae7a42754eb54237d00a441c392d9cd59f09799df3",
+  "source": "actual offline Chromium dashboard interactions, not mockup",
+  "external_requests": [],
+  "page_errors": []
+}

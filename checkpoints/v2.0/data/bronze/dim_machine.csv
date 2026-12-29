@@ -1,0 +1,13 @@
+machine_id,name,line,product,x,z,ideal_rate_uph,unit_price_brl,unit_material_brl,operators_per_shift
+M01,Torno autônomo 01,Usinagem,Componente metálico,-18,-9,20,38,17,2
+M02,Centro CNC 02,Usinagem,Componente metálico,-6,-9,22,38,17,2
+M03,Fresadora 03,Usinagem,Componente metálico,6,-9,24,38,17,2
+M04,Célula de precisão 04,Usinagem,Componente metálico,18,-9,26,38,17,2
+M05,Robô de montagem 05,Montagem,Conjunto mecânico,-18,2,30,27,12,2
+M06,Prensa de montagem 06,Montagem,Conjunto mecânico,-6,2,32,27,12,2
+M07,Montadora 07,Montagem,Conjunto mecânico,6,2,34,27,12,2
+M08,Célula de união 08,Montagem,Conjunto mecânico,18,2,36,27,12,2
+M09,Dosadora 09,Embalagem,Kit industrial,-18,13,42,18,8,2
+M10,Seladora 10,Embalagem,Kit industrial,-6,13,44,18,8,2
+M11,Embaladora 11,Embalagem,Kit industrial,6,13,46,18,8,2
+M12,Célula de acabamento 12,Embalagem,Kit industrial,18,13,48,18,8,2
